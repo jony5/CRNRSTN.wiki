@@ -1,5 +1,7 @@
 The CRNRSTN Suite :: can be configured for your environment(s) within a short amount of time. Only FTP access to web accessible directory for each environment is needed. This guide will convey learnings that I have gained from working with CRNRSTN over the last 4 years and will help to reduce the amount of friction experienced during the configuration/installation process. In general, if all hosting environments have been defined and configured correctly within the CRNRSTN config file, you will be good to go. Forgetting to replace DEMO config data and placeholders with real data, incorrect paths to resources, and inserting typos are the three (3) main sources of CRNRSTN configuration errors.
 
+For a detailed step by step demo/walk-through of the construction of the CRNRSTN configuration file, traverse the left navigation of the CRNRSTN Suite :: documentation web site from top to bottom...beginning with documentation for the CRNRSTN constructor [here](http://crnrstn.evifweb.com/documentation/classes/crnrstn/__construct/?ns=crnrstn).
+
 ## Overview of configuration/installation steps ::
 1. Download the CRNRSTN repository from GitHub.
 1. Promote all CRNRSTN files to all hosting environments where your application will be running.
